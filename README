@@ -1,0 +1,38 @@
+# The Uncertain Path to Reward: Neural Mechanisms of Intolerance of Uncertainty in Reward Processing. Cortex
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: The Uncertain Path to Reward: Neural Mechanisms of Intolerance of Uncertainty in Reward Processing. Cortex. This deposit contains 214 participant(s); 214 EEG recording(s); task(s): doors. Source record: https://zenodo.org/records/17099892.
+Here we are making our raw EEG data available for interested readers of the article titled The Uncertain Path to Reward: Neural Mechanisms of Intolerance of Uncertainty in Reward Processing.This dataset is also available for future replication efforts and collaborations. For the use of this dataset in a publication, you should get in contact with Marcelo Malbec (memalbec@uc.cl) and Matthias Wieser (wieser@essb.eur.nl).This dataset contains raw EEG recordings (BioSemi .bdf) from 214 participants who performed the Doors Task. The recording used a 32 channel 1020 setup. Online references were DRL CMS. The EEG data are split into two zip archives due to file size.
+
+This BIDS dataset contains 214 recordings (214 BDF) from 214 subject labels, 149.6 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Malbec, Marcelo. "The Uncertain Path to Reward: Neural Mechanisms of Intolerance of Uncertainty in Reward Processing. Cortex". https://zenodo.org/records/17099892. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: The Uncertain Path to Reward: Neural Mechanisms of Intolerance of Uncertainty in Reward Processing. Cortex, https://doi.org/10.5281/zenodo.17099892 (CC-BY-4.0), retrieved 2026-12-07.
+Associated publication: https://doi.org/10.1016/j.cortex.2025.09.010
+
+## What was converted
+- Every EEG/physiological recording in BDF format found in the upstream record, one BIDS recording per upstream file. Subject, session, task, run and acquisition labels come from a mapping of the upstream recording files written by reading the upstream record, its documentation files and its publication (the basis of each file's labels is quoted in the mapping, which is not part of this deposit).
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+- The file names of this upstream record do not carry subject or task labels. Subject, session, task, run and acquisition labels were assigned file by file by reading the upstream record, its documentation files and its publication; 214 subject labels result.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: 1 .txt file(s); everything in the 2 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 512.0 Hz.
+
+## Licence and ethics status (2026-12-07)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: Informed consent was obtained before participation, and the research protocol was approved by the ethical board of the Erasmus School of Behavioural and Social Sciences in accordance with the declaration of Helsinki.
+
+## At a glance
+
+- 214 participant(s); 214 EEG recording(s); task(s): doors; device (sidecar): Biosemi; sampling 512.0 Hz (conversion is signal-identical; details in Conversion above).

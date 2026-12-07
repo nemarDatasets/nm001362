@@ -1,0 +1,19 @@
+{
+  "TaskName": "Doors Task",
+  "Manufacturer": "Biosemi",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 512.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 2483.998046875,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 45,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 1,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "Doors Task with varying levels of uncertainty (risk) regarding rewards; feedback-related ERPs to reward and no-reward feedback were analysed (Cortex 2025 abstract: 'using the Doors Task, which incorporated varying levels of uncertainty (i.e., risk) regarding rewards')."
+}

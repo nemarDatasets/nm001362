@@ -1,0 +1,24 @@
+{
+  "Name": "The Uncertain Path to Reward: Neural Mechanisms of Intolerance of Uncertainty in Reward Processing. Cortex",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Malbec, Marcelo"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.17099892",
+      "URL": "https://zenodo.org/records/17099892"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.cortex.2025.09.010",
+    "https://zenodo.org/records/17099892"
+  ],
+  "EthicsApprovals": [
+    "Informed consent was obtained before participation, and the research protocol was approved by the ethical board of the Erasmus School of Behavioural and Social Sciences in accordance with the declaration of Helsinki."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
