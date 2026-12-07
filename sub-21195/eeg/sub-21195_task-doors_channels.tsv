@@ -39,11 +39,11 @@ EXG5	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
 EXG6	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
 EXG7	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
 EXG8	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-GSR1	EEG	n/a	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-GSR2	EEG	n/a	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-Erg1	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-Erg2	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
+GSR1	GSR	n/a	0.0	104.0	ElectroEncephaloGram	512	good	n/a
+GSR2	GSR	n/a	0.0	104.0	ElectroEncephaloGram	512	good	n/a
+Erg1	MISC	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
+Erg2	MISC	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
 Resp	RESP	uV	0.0	104.0	Respiration	512	good	n/a
-Plet	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-Temp	MISC	n/a	0.0	104.0	Miscellaneous	512	good	n/a
+Plet	PPG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
+Temp	TEMP	n/a	0.0	104.0	Miscellaneous	512	good	n/a
 Status	TRIG	n/a	0.0	104.0	Trigger	512	good	n/a

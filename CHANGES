@@ -1,3 +1,9 @@
+1.0.2 2026-12-07
+  - README rewritten: states that this is raw EEG of the Doors Task only, the source record version and licence (with the record's request to contact the authors before publishing with the data), that all 214 BDF files of the two archives were converted and only the trigger-code table was left out, the participant count from the publication and record, how subject labels follow the source file names, the channel layout, and the NeuralReport summary.
+  - Corrected a README sentence that said the source file names carry no subject labels; the subject labels are the source file names.
+  - Channel types in the 214 channels.tsv files: the BioSemi auxiliary inputs GSR1 and GSR2 are now GSR, Erg1 and Erg2 MISC, Plet PPG and Temp TEMP (previously EEG or MISC); EEGChannelCount 45 -> 40 and MiscChannelCount 1 -> 2 (Erg1, Erg2) in the matching eeg.json files. No signal data changed.
+  - Version in dataset_description.json set to 1.0.2.
+
 1.0.1 2026-12-07
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.

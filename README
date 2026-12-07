@@ -2,37 +2,48 @@
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: The Uncertain Path to Reward: Neural Mechanisms of Intolerance of Uncertainty in Reward Processing. Cortex. This deposit contains 214 participant(s); 214 EEG recording(s); task(s): doors. Source record: https://zenodo.org/records/17099892.
-Here we are making our raw EEG data available for interested readers of the article titled The Uncertain Path to Reward: Neural Mechanisms of Intolerance of Uncertainty in Reward Processing.This dataset is also available for future replication efforts and collaborations. For the use of this dataset in a publication, you should get in contact with Marcelo Malbec (memalbec@uc.cl) and Matthias Wieser (wieser@essb.eur.nl).This dataset contains raw EEG recordings (BioSemi .bdf) from 214 participants who performed the Doors Task. The recording used a 32 channel 1020 setup. Online references were DRL CMS. The EEG data are split into two zip archives due to file size.
+Raw scalp EEG (BioSemi ActiveTwo, BDF, 512 Hz) from 214 undergraduate participants performing the Doors Task, a monetary gambling task with reward feedback under three levels of uncertainty (risk cues), recorded for a study of intolerance of uncertainty and feedback-related brain activity. One continuous recording per participant (`task-doors`). EEG only: the questionnaire and processed data of the study are not part of the source record or of this dataset. The recordings are raw: no filtering, re-referencing, resampling or epoching was applied.
 
-This BIDS dataset contains 214 recordings (214 BDF) from 214 subject labels, 149.6 h of data in total (measured from the file headers).
-
-
-## Citation and contact
-
-Malbec, Marcelo. "The Uncertain Path to Reward: Neural Mechanisms of Intolerance of Uncertainty in Reward Processing. Cortex". https://zenodo.org/records/17099892. This deposit is a signal-identical BIDS conversion of that release.
+The dataset name is the title of the source record, which is the title of the associated article followed by the journal name.
 
 ## Source
-Upstream record: The Uncertain Path to Reward: Neural Mechanisms of Intolerance of Uncertainty in Reward Processing. Cortex, https://doi.org/10.5281/zenodo.17099892 (CC-BY-4.0), retrieved 2026-12-07.
-Associated publication: https://doi.org/10.1016/j.cortex.2025.09.010
 
-## What was converted
-- Every EEG/physiological recording in BDF format found in the upstream record, one BIDS recording per upstream file. Subject, session, task, run and acquisition labels come from a mapping of the upstream recording files written by reading the upstream record, its documentation files and its publication (the basis of each file's labels is quoted in the mapping, which is not part of this deposit).
-- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
-- The file names of this upstream record do not carry subject or task labels. Subject, session, task, run and acquisition labels were assigned file by file by reading the upstream record, its documentation files and its publication; 214 subject labels result.
+- Source title: The Uncertain Path to Reward: Neural Mechanisms of Intolerance of Uncertainty in Reward Processing. Cortex
+- Source record: Malbec, Marcelo (2025). Zenodo, https://doi.org/10.5281/zenodo.17099892 (published 2025-09-12; the record's only version).
+- Licence of the source record: Creative Commons Attribution 4.0 International. This dataset is distributed under the same licence (`CC-BY-4.0`). The record's description adds a request: "For the use of this dataset in a publication, you should get in contact with Marcelo Malbec (memalbec@uc.cl) and Matthias Wieser (wieser@essb.eur.nl)."
+- Publication: Malbec, M., Harrewijn, A., Franken, I. H. A., & Wieser, M. J. (2025). The uncertain path to reward: Neural mechanisms of intolerance of uncertainty in reward processing. Cortex, 192, 227-241. https://doi.org/10.1016/j.cortex.2025.09.010 . Its scientific transparency statement lists https://doi.org/10.5281/zenodo.17099892 for the raw data. The article also points to an OSF project for its code, processed data and questionnaires; that project is not a source of this dataset.
 
-## What was left out
-Files of the upstream record that are not recordings are not part of this deposit: 1 .txt file(s); everything in the 2 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+## What was converted and what was left out
 
-## Conversion
+The source record holds two zip archives (`DoorsEEG_sub-21001-21100.zip`, `DoorsEEG_sub-21101-21214.zip`) and one text file.
+- Converted: all 214 BDF files in the two archives, one BIDS recording per file. The archives contain nothing else.
+- Left out: `Doors exp_Triggers.txt`, the record's table of trigger codes (cue, door choice, feedback, catch trials, breaks). It remains available in the source record; the codes themselves are in each recording's `Status` channel.
+- The BDF signal data were not modified. The BDF header's start date and the patient and recording identification fields were anonymised.
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 512.0 Hz.
+## Participants and recordings
 
-## Licence and ethics status (2026-12-07)
+- Participants: 214. The publication states that 214 psychology undergraduate students took part, and the record describes recordings from 214 participants. The publication excluded 11 of them from its analyses (instruction comprehension, behavioural performance, one with corrupted EEG data, two with missing questionnaires; final sample 203); all 214 recordings are included here as deposited.
+- Subject labels are the source file names: 213 files are named with a five-digit participant code (`sub-21001` to `sub-21215`, with gaps); one file is named `2-3-11138.bdf`, and its label `sub-2311138` is that name without the hyphens. The record does not explain that name, and no link to another code was assumed. `participants.tsv` lists the labels only; no demographic or questionnaire data were added.
+- Recordings: 214 continuous recordings, one per participant, 149.56 h in total, measured from the file headers (31 to 75 minutes each).
+- Task label `doors`: the Doors Task as described in the publication (four blocks of 92 trials after a training phase; choose one of four doors, then reward or no-reward feedback).
+- Events: no `events.tsv` files were written. Trigger codes are in the BDF `Status` channel and are documented in the record's `Doors exp_Triggers.txt`.
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Informed consent was obtained before participation, and the research protocol was approved by the ethical board of the Erasmus School of Behavioural and Social Sciences in accordance with the declaration of Helsinki.
+## Channels
 
-## At a glance
+Each recording has 48 channels at 512 Hz:
+- 32 scalp electrodes (10-20 layout), as described in the publication.
+- 8 BioSemi external inputs `EXG1` to `EXG8`, typed `EEG`. The publication describes four external EOG electrodes (above and below the left eye, outer canthus of each eye) but does not say which inputs carry them, so all eight keep their recorded names. `EEGChannelCount` (40) counts the 32 scalp channels plus these 8 inputs.
+- 7 BioSemi auxiliary sensor inputs recorded in the files: `GSR1`, `GSR2` (typed `GSR`), `Erg1`, `Erg2` (typed `MISC`), `Resp` (`RESP`), `Plet` (`PPG`) and `Temp` (`TEMP`). The publication does not use them.
+- 1 trigger channel `Status` (`TRIG`).
 
-- 214 participant(s); 214 EEG recording(s); task(s): doors; device (sidecar): Biosemi; sampling 512.0 Hz (conversion is signal-identical; details in Conversion above).
+## Other content
+
+- `derivatives/neuralreport/`: an automated signal-quality summary (HTML report and JSON summary) computed by NEMAR from the converted recordings. It is not part of the source record.
+
+## Ethics
+
+`EthicsApprovals` quotes the publication (section 2.1, Participants): "Informed consent was obtained before participation, and the research protocol was approved by the ethical board of the Erasmus School of Behavioural and Social Sciences in accordance with the declaration of Helsinki."
+
+## Citation
+
+Please cite the source record (Malbec, 2025, https://doi.org/10.5281/zenodo.17099892) and the publication (https://doi.org/10.1016/j.cortex.2025.09.010).

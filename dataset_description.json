@@ -14,11 +14,11 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.cortex.2025.09.010",
-    "https://zenodo.org/records/17099892"
+    "https://doi.org/10.5281/zenodo.17099892"
   ],
   "EthicsApprovals": [
     "Informed consent was obtained before participation, and the research protocol was approved by the ethical board of the Erasmus School of Behavioural and Social Sciences in accordance with the declaration of Helsinki."
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the source record (Malbec, 2025, Zenodo, doi:10.5281/zenodo.17099892) and the publication Malbec, Harrewijn, Franken & Wieser (2025), Cortex 192:227-241, doi:10.1016/j.cortex.2025.09.010."
 }
