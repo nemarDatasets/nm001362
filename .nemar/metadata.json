@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "The Uncertain Path to Reward: Neural Mechanisms of Intolerance of Uncertainty in Reward Processing. Cortex",
+  "description": "Raw 32-channel scalp EEG (BioSemi ActiveTwo, 512 Hz) from 214 undergraduate participants performing the Doors Task, a monetary gambling paradigm with reward feedback under three levels of uncertainty. The recordings were collected to study how intolerance of uncertainty relates to feedback-related brain activity during reward processing. Each participant has one continuous recording, along with auxiliary physiological channels and a trigger channel.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using 32 scalp electrodes in a 10-20 layout, 8 external inputs (including EOG electrodes), auxiliary physiological sensors and a trigger Status channel. Participants completed the Doors Task: after a training phase, four blocks of 92 trials in which they chose one of four doors and then received reward or no-reward feedback. The recordings are raw, with no filtering, re-referencing, resampling or epoching applied.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Malbec, Marcelo": {
       "orcid": "0000-0001-9626-9562",
@@ -13,6 +18,33 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "intolerance of uncertainty"
+    },
+    {
+      "term": "reward processing"
+    },
+    {
+      "term": "feedback-related negativity"
+    },
+    {
+      "term": "gambling task"
+    },
+    {
+      "term": "Reward",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012201"
+    },
+    {
+      "term": "Uncertainty",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D035501"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.17099892",
@@ -35,14 +67,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "The Uncertain Path to Reward: Neural Mechanisms of Intolerance of Uncertainty in Reward Processing. Cortex",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "36.97 GB (216 files)"
   ],
@@ -54,31 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "Raw 32-channel BioSemi EEG recordings from 214 participants performing the Doors Task, collected to study neural mechanisms of intolerance of uncertainty in reward processing. The dataset accompanies a Cortex article and is shared for replication efforts and collaboration. It is a signal-identical BIDS conversion of a Zenodo release.",
-  "methods_description": "EEG was recorded with a BioSemi system using a 32-channel 10-20 montage, with DRL/CMS online references, at a 512 Hz sampling rate. Participants performed the Doors Task.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "reward processing"
-    },
-    {
-      "term": "intolerance of uncertainty"
-    },
-    {
-      "term": "Doors Task"
-    },
-    {
-      "term": "Reward",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012201"
-    },
-    {
-      "term": "Uncertainty",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D035501"
-    }
-  ],
-  "source_hash": "0e75bce899552d6a29fe1c9409ef97b6a95059c2eda81ce0b0928e9b655234ff"
+  "source_hash": "c7a2ba3bf0ea7e64d7618c3f26e35e425b3580258bdccc6ec1638766c12fef5f"
 }
