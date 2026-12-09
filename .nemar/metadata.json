@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Uncertain Path to Reward: Neural Mechanisms of Intolerance of Uncertainty in Reward Processing. Cortex",
-  "description": "Raw 32-channel scalp EEG (BioSemi ActiveTwo, 512 Hz) from 214 undergraduate participants performing the Doors Task, a monetary gambling paradigm with reward feedback under three levels of uncertainty. The recordings were collected to study how intolerance of uncertainty relates to feedback-related brain activity during reward processing. Each participant has one continuous recording, along with auxiliary physiological channels and a trigger channel.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using 32 scalp electrodes in a 10-20 layout, 8 external inputs (including EOG electrodes), auxiliary physiological sensors and a trigger Status channel. Participants completed the Doors Task: after a training phase, four blocks of 92 trials in which they chose one of four doors and then received reward or no-reward feedback. The recordings are raw, with no filtering, re-referencing, resampling or epoching applied.",
+  "description": "Raw 32-channel scalp EEG (BioSemi ActiveTwo, 512 Hz) from 214 undergraduate participants performing the Doors Task, a monetary gambling task with reward feedback under three levels of uncertainty. The data were collected to study how intolerance of uncertainty relates to feedback-related brain activity during reward processing. Recordings are unprocessed and include external EOG and auxiliary physiological channels.",
+  "methods_description": "Continuous EEG was recorded with a BioSemi ActiveTwo system at 512 Hz using 32 scalp electrodes in a 10-20 layout, 8 external inputs, and auxiliary sensors (GSR, ergometer, respiration, plethysmograph, temperature). Participants completed a training phase and then four blocks of 92 trials, choosing one of four doors and receiving reward or no-reward feedback. Trigger codes are stored in the Status channel. No filtering, re-referencing, resampling or epoching was applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c7a2ba3bf0ea7e64d7618c3f26e35e425b3580258bdccc6ec1638766c12fef5f"
+  "source_hash": "8e76056ba59c091326ca9641c25b0dfffa88b7bc4ba4cb398481820a23385b08"
 }
